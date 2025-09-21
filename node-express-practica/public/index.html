@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Tareas • Node + Express</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Mis tareas</h1>
+
+    <form id="new-task-form" autocomplete="off">
+      <input id="title" type="text" placeholder="Nueva tarea..." required />
+      <button type="submit">Agregar</button>
+    </form>
+
+    <ul id="list" class="list"></ul>
+  </main>
+
+  <template id="item-template">
+    <li class="item">
+      <label>
+        <input type="checkbox" class="chk" />
+        <span class="txt"></span>
+      </label>
+      <button class="del">Eliminar</button>
+    </li>
+  </template>
+
+  <script src="app.js" defer></script>
+</body>
+</html>
